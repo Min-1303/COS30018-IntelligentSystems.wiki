@@ -3,7 +3,7 @@ Welcome to the COS30018-IntelligentSystems wiki!
 Task 1: 
 [Task B1 - Setup.pdf](https://github.com/user-attachments/files/16633769/Task.B1.-.Setup.pdf)
 
-Task 2:
+Task 2: resubmission (with visual output)
 [Task B2 - Data Processing 1.pdf](https://github.com/user-attachments/files/16920690/Task.B2.-.Data.Processing.1.pdf)
 
 
