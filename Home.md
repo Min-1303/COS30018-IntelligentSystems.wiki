@@ -4,13 +4,15 @@ Task 1:
 [Task B1 - Setup.pdf](https://github.com/user-attachments/files/16633769/Task.B1.-.Setup.pdf)
 
 Task 2:
-[Task B2 - Data Processing 1.pdf](https://github.com/user-attachments/files/16721168/Task.B2.-.Data.Processing.1.pdf)
+[Task B2 - Data Processing 1.pdf](https://github.com/user-attachments/files/16920690/Task.B2.-.Data.Processing.1.pdf)
+
 
 Task 3:
 [Task B3 - Data Processing 2.pdf](https://github.com/user-attachments/files/16827137/Task.B3.-.Data.Processing.2.pdf)
 
 Task 4:
-[Task B4 - Machine Learning 1.pdf](https://github.com/user-attachments/files/16920663/Task.B4.-.Machine.Learning.1.pdf)
+[Task B4 - Machine Learning 1.pdf](https://github.com/user-attachments/files/16920691/Task.B4.-.Machine.Learning.1.pdf)
+
 
 
 
