@@ -9,4 +9,8 @@ Task 2:
 Task 3:
 [Task B3 - Data Processing 2.pdf](https://github.com/user-attachments/files/16827137/Task.B3.-.Data.Processing.2.pdf)
 
+Task 4:
+[Task B4 - Machine Learning 1.pdf](https://github.com/user-attachments/files/16920663/Task.B4.-.Machine.Learning.1.pdf)
+
+
 
