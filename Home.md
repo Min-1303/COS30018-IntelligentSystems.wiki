@@ -19,6 +19,9 @@ Task 5 (reupload):
 Task 6 (reupload):
 [Task B6 - Machine Learning 3.pdf](https://github.com/user-attachments/files/17349727/Task.B6.-.Machine.Learning.3.pdf)
 
+Task 7: 
+[Task B7 - Extension.pdf](https://github.com/user-attachments/files/17349855/Task.B7.-.Extension.pdf)
+
 
 
 
