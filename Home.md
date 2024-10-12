@@ -13,11 +13,12 @@ Task 3:
 Task 4 (reupload): 
 [Task B4 - Machine Learning 1.pdf](https://github.com/user-attachments/files/17022353/Task.B4.-.Machine.Learning.1.pdf)
 
-Task 5:
+Task 5 (reupload):
 [Task B5 - Machine Learning 2.pdf](https://github.com/user-attachments/files/17347969/Task.B5.-.Machine.Learning.2.pdf)
 
-Task 6:
-[Task B6 - Machine Learning 3.pdf](https://github.com/user-attachments/files/17177400/Task.B6.-.Machine.Learning.3.pdf)
+Task 6 (reupload):
+[Task B6 - Machine Learning 3.pdf](https://github.com/user-attachments/files/17349727/Task.B6.-.Machine.Learning.3.pdf)
+
 
 
 
