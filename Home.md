@@ -22,6 +22,10 @@ Task 6 (reupload):
 Task 7: 
 [Task B7 - Extension.pdf](https://github.com/user-attachments/files/17349855/Task.B7.-.Extension.pdf)
 
+Independent Research:
+[Independent_research.pdf](https://github.com/user-attachments/files/17528808/Independent_research.pdf)
+
+
 
 
 
